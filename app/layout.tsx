@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import { Pacifico, Quicksand } from "next/font/google";
+import "./globals.css";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+
+const quicksand = Quicksand({
+  variable: "--font-quicksand",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
+
+const pacifico = Pacifico({
+  variable: "--font-pacifico",
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+export const metadata: Metadata = {
+  title: "Ina Helan — Portfolio",
+  description:
+    "Portfolio pribadi Ina Helan (@Inhel25) — modern, rapi, dengan sentuhan biru pastel yang imut.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html
+      lang="id"
+      data-theme="inablue"
+      className={`${quicksand.variable} ${pacifico.variable} h-full antialiased`}
+    >
+      <body className="min-h-full flex flex-col font-sans text-[#1f3b5c]">
+        <Navbar />
+        <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
+          {children}
+        </main>
+        <Footer />
+      </body>
+    </html>
+  );
+}
