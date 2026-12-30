@@ -1,4 +1,35 @@
+import type { Metadata } from "next";
 import ContactClient from "@/components/ContactClient";
+import { PROFILE } from "@/lib/data";
+import { absoluteUrl } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description: `Hubungi ${PROFILE.fullName} (@${PROFILE.handle}) untuk diskusi, kolaborasi proyek web, atau menyapa.`,
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    type: "website",
+    url: absoluteUrl("/contact"),
+    title: `Contact | ${PROFILE.fullName}`,
+    description: `Hubungi ${PROFILE.fullName} (@${PROFILE.handle}) lewat email atau GitHub.`,
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: `Contact ${PROFILE.fullName}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `Contact | ${PROFILE.fullName}`,
+    description: `Hubungi ${PROFILE.fullName} (@${PROFILE.handle}) lewat email atau GitHub.`,
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+};
 
 export default function ContactPage() {
   return (

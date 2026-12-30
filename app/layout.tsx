@@ -1,8 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Pacifico, Quicksand } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { PROFILE } from "@/lib/data";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 
 const quicksand = Quicksand({
   variable: "--font-quicksand",
@@ -16,10 +18,75 @@ const pacifico = Pacifico({
   weight: ["400"],
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#e0f4ff" },
+    { media: "(prefers-color-scheme: dark)", color: "#1f3354" },
+  ],
+  colorScheme: "light dark",
+};
+
 export const metadata: Metadata = {
-  title: "Kristina Ina Helan — Portfolio",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: `${PROFILE.fullName} — Portfolio`,
+    template: `%s | ${PROFILE.fullName}`,
+  },
   description:
-    "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
+    "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA). Menampilkan profil, proyek web, eksplorasi UI biru pastel, dan kontak.",
+  keywords: [
+    "Kristina Ina Helan",
+    "Ina Helan",
+    "Inhel25",
+    "Portfolio",
+    "D4 Manajemen Informatika",
+    "UNESA",
+    "Universitas Negeri Surabaya",
+    "Frontend Developer",
+    "Web Portfolio",
+    "Next.js",
+  ],
+  authors: [{ name: PROFILE.fullName, url: PROFILE.githubUrl }],
+  creator: PROFILE.fullName,
+  publisher: PROFILE.fullName,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "id_ID",
+    url: SITE_URL,
+    siteName: `${PROFILE.fullName} — Portfolio`,
+    title: `${PROFILE.fullName} — Portfolio`,
+    description:
+      "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: PROFILE.fullName,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `${PROFILE.fullName} — Portfolio`,
+    description:
+      "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
 export default function RootLayout({

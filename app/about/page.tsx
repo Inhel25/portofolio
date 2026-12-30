@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { CloudIcon, CodeIcon, HeartIcon } from "@/components/Icons";
 import FunFactCard from "@/components/FunFactCard";
 import {
@@ -8,6 +9,35 @@ import {
   TIMELINE,
   WORK_STRENGTHS,
 } from "@/lib/data";
+import { absoluteUrl } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Tentang",
+  description: `Kenalan lebih dekat dengan ${PROFILE.fullName}, mahasiswi ${PROFILE.major} ${PROFILE.campus}. Skills, nilai kerja, dan perjalanan belajar.`,
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    type: "profile",
+    url: absoluteUrl("/about"),
+    title: `Tentang | ${PROFILE.fullName}`,
+    description: `Profil singkat, latar belakang studi ${PROFILE.major} di ${PROFILE.campus}, dan ketertarikan ${PROFILE.fullName}.`,
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: PROFILE.fullName,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `Tentang | ${PROFILE.fullName}`,
+    description: `Profil singkat ${PROFILE.fullName} — ${PROFILE.major}, ${PROFILE.campus}.`,
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+};
 
 export default function AboutPage() {
   return (

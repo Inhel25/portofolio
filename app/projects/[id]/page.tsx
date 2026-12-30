@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -7,12 +8,74 @@ import {
   ExternalIcon,
   GitHubIcon,
 } from "@/components/Icons";
-import { PROJECTS } from "@/lib/data";
+import { PROFILE, PROJECTS } from "@/lib/data";
+import { absoluteUrl } from "@/lib/site";
 
 export function generateStaticParams() {
   return PROJECTS.map((project) => ({
     id: project.id,
   }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+  const { id } = await params;
+  const project = PROJECTS.find((p) => p.id === id);
+
+  if (!project) {
+    return {
+      title: "Project Tidak Ditemukan",
+      robots: { index: false, follow: false },
+    };
+  }
+
+  const pagePath = `/projects/${project.id}`;
+  const pageUrl = absoluteUrl(pagePath);
+  const metaDescription = `${project.description} — Oleh ${PROFILE.fullName} (@${PROFILE.handle}).`;
+
+  return {
+    title: project.title,
+    description: metaDescription,
+    keywords: [
+      project.title,
+      project.category,
+      ...project.tags,
+      PROFILE.fullName,
+      PROFILE.handle,
+    ],
+    alternates: {
+      canonical: pagePath,
+    },
+    openGraph: {
+      type: "article",
+      url: pageUrl,
+      title: `${project.title} | ${PROFILE.fullName}`,
+      description: metaDescription,
+      authors: [PROFILE.fullName],
+      tags: project.tags,
+      images: [
+        {
+          url: absoluteUrl(PROFILE.avatarUrl),
+          width: 512,
+          height: 512,
+          alt: project.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary",
+      title: `${project.title} | ${PROFILE.fullName}`,
+      description: metaDescription,
+      images: [absoluteUrl(PROFILE.avatarUrl)],
+    },
+    robots: {
+      index: !project.isPlaceholder,
+      follow: true,
+    },
+  };
 }
 
 export default async function ProjectDetailPage({
@@ -31,9 +94,29 @@ export default async function ProjectDetailPage({
   const prevProject = index > 0 ? PROJECTS[index - 1] : null;
   const nextProject = index < PROJECTS.length - 1 ? PROJECTS[index + 1] : null;
   const isInternalDemo = project.demoUrl?.startsWith("/");
+  const projectJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    name: project.title,
+    description: project.overview,
+    url: absoluteUrl(`/projects/${project.id}`),
+    codeRepository: project.repoUrl,
+    programmingLanguage: project.tags,
+    author: {
+      "@type": "Person",
+      name: PROFILE.fullName,
+      url: absoluteUrl("/"),
+    },
+    dateCreated: project.year,
+    genre: project.category,
+  };
 
   return (
     <div className="space-y-10 max-w-4xl mx-auto pt-4">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }}
+      />
       {/* Back link */}
       <div>
         <Link

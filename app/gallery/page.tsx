@@ -1,5 +1,35 @@
+import type { Metadata } from "next";
 import { CloudIcon, HeartIcon } from "@/components/Icons";
-import { GALLERY_ITEMS } from "@/lib/data";
+import { GALLERY_ITEMS, PROFILE } from "@/lib/data";
+import { absoluteUrl } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Gallery",
+  description: `Galeri moodboard, eksperimen warna biru pastel, dan inspirasi UI milik ${PROFILE.fullName}.`,
+  alternates: {
+    canonical: "/gallery",
+  },
+  openGraph: {
+    type: "website",
+    url: absoluteUrl("/gallery"),
+    title: `Gallery | ${PROFILE.fullName}`,
+    description: `Scrapbook & moodboard desain biru pastel milik ${PROFILE.fullName}.`,
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: `Gallery ${PROFILE.fullName}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `Gallery | ${PROFILE.fullName}`,
+    description: `Scrapbook & moodboard desain biru pastel milik ${PROFILE.fullName}.`,
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+};
 
 export default function GalleryPage() {
   return (

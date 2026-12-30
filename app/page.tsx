@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRightIcon,
@@ -9,12 +10,62 @@ import {
 } from "@/components/Icons";
 import ProjectCard from "@/components/ProjectCard";
 import { PROFILE, PROJECTS, SKILLS, WORK_STRENGTHS } from "@/lib/data";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: `${PROFILE.fullName} — Portfolio`,
+  },
+  description: `Portfolio pribadi ${PROFILE.fullName} (@${PROFILE.handle}), mahasiswi ${PROFILE.major} ${PROFILE.campus}. Menampilkan profil, proyek web modern biru pastel, galeri UI, dan kontak.`,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "profile",
+    url: absoluteUrl("/"),
+    title: `${PROFILE.fullName} — Portfolio`,
+    description: `Portfolio pribadi ${PROFILE.fullName} (@${PROFILE.handle}), mahasiswi ${PROFILE.major} ${PROFILE.campus}.`,
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: PROFILE.fullName,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `${PROFILE.fullName} — Portfolio`,
+    description: `Portfolio pribadi ${PROFILE.fullName} (@${PROFILE.handle}), mahasiswi ${PROFILE.major} ${PROFILE.campus}.`,
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+};
 
 export default function HomePage() {
   const featured = PROJECTS.filter((p) => p.featured).slice(0, 3);
+  const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: PROFILE.fullName,
+    alternateName: [PROFILE.name, PROFILE.handle],
+    url: SITE_URL,
+    image: absoluteUrl(PROFILE.avatarUrl),
+    sameAs: [PROFILE.githubUrl],
+    affiliation: {
+      "@type": "CollegeOrUniversity",
+      name: PROFILE.campus,
+    },
+    knowsAbout: PROFILE.focusAreas,
+    description: `Mahasiswi ${PROFILE.major} di ${PROFILE.campus}.`,
+  };
 
   return (
     <div className="space-y-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+      />
       {/* HERO SECTION */}
       <section className="relative pt-6 sm:pt-10">
         <div className="cute-card rounded-[2rem] p-7 sm:p-12 overflow-hidden relative soft-grid-pattern">

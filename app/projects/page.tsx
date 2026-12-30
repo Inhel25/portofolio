@@ -1,6 +1,36 @@
+import type { Metadata } from "next";
 import { GitHubIcon } from "@/components/Icons";
 import ProjectsClient from "@/components/ProjectsClient";
 import { PROFILE } from "@/lib/data";
+import { absoluteUrl } from "@/lib/site";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description: `Kumpulan proyek web, desain UI, dan dokumentasi GitHub @${PROFILE.handle} milik ${PROFILE.fullName}.`,
+  alternates: {
+    canonical: "/projects",
+  },
+  openGraph: {
+    type: "website",
+    url: absoluteUrl("/projects"),
+    title: `Projects | ${PROFILE.fullName}`,
+    description: `Jelajahi karya web, desain UI, dan statistik GitHub @${PROFILE.handle}.`,
+    images: [
+      {
+        url: absoluteUrl(PROFILE.avatarUrl),
+        width: 512,
+        height: 512,
+        alt: `Projects ${PROFILE.fullName}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: `Projects | ${PROFILE.fullName}`,
+    description: `Karya web, desain UI, dan statistik GitHub @${PROFILE.handle}.`,
+    images: [absoluteUrl(PROFILE.avatarUrl)],
+  },
+};
 
 export default function ProjectsPage() {
   return (
