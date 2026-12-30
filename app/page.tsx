@@ -49,10 +49,10 @@ export default function HomePage() {
               </div>
 
               <p className="text-base sm:text-lg text-[#4c6f91] max-w-xl mx-auto md:mx-0 leading-relaxed font-medium">
+                Mahasiswi <span className="font-bold text-[#2d69a6]">{PROFILE.major}</span> di{" "}
+                <span className="font-bold text-[#2d69a6]">{PROFILE.campus}</span>.
                 Fokus membangun tampilan web yang{" "}
-                <span className="font-bold text-[#2d69a6]">modern, responsif, rapi, dan tetap manis</span>.
-                Antusias berkontribusi dalam tim dan siap berkembang melalui
-                kesempatan <span className="font-bold text-[#3f84d4]">magang / internship</span>.
+                <span className="font-bold text-[#3f84d4]">modern, responsif, rapi, dan tetap manis</span>.
               </p>
 
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">

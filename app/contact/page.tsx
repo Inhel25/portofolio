@@ -18,8 +18,8 @@ export default function ContactPage() {
           </span>
         </h1>
         <p className="text-sm sm:text-base text-[#547596] leading-relaxed">
-          Terbuka untuk informasi program magang, kolaborasi project web, atau
-          diskusi ringan seputar frontend.
+          Terbuka untuk diskusi, kolaborasi proyek web, atau sekadar menyapa
+          dan berkenalan.
         </p>
       </section>
 

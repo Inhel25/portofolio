@@ -23,16 +23,17 @@ export const PROFILE = {
   avatarUrl: "https://avatars.githubusercontent.com/u/283943936?v=4",
   githubUrl: "https://github.com/Inhel25",
   email: "kristina.inahelan@example.com",
-  roleHeadline: "Frontend & UI Web Enthusiast",
+  roleHeadline: "D4 Manajemen Informatika • UNESA",
+  campus: "Universitas Negeri Surabaya (UNESA)",
+  major: "D4 Manajemen Informatika",
   tagline: "Rapi, komunikatif, dan selalu antusias belajar hal baru.",
-  status: "Open for Internship (Magang)",
-  location: "Indonesia",
-  internshipFocus: [
+  status: "Open to collaborate & connect",
+  location: "Surabaya, Indonesia",
+  focusAreas: [
     "Frontend Web Development",
     "UI/UX Implementation",
-    "Landing Page & Responsive Design",
+    "Information Management & Web Systems",
   ],
-  availability: "Tersedia untuk program magang (remote / hybrid / onsite)",
 };
 
 export const PROJECTS: ProjectItem[] = [
@@ -124,9 +125,9 @@ export const WORK_STRENGTHS = [
 
 export const FAVORITES = [
   { category: "Nama Lengkap", value: "Kristina Ina Helan" },
+  { category: "Program Studi", value: "D4 Manajemen Informatika" },
+  { category: "Kampus", value: "Universitas Negeri Surabaya (UNESA)" },
   { category: "Warna Favorit", value: "Biru pastel, baby blue, sky blue" },
-  { category: "Minat Utama", value: "Frontend Web & UI Implementation" },
-  { category: "Prinsip Kerja", value: "Rapi, tepat waktu, & terbuka revisi" },
   { category: "Motto", value: "Tiny commits, steady growth, clear result." },
 ];
 
@@ -147,9 +148,9 @@ export const FUN_FACTS = [
 
 export const TIMELINE = [
   {
-    period: "2026 — Sekarang",
-    title: "Persiapan Magang & Penguatan Portfolio",
-    desc: "Membangun portfolio pribadi Kristina Ina Helan dengan Next.js + Tailwind CSS + DaisyUI, merapikan GitHub @Inhel25, dan menyiapkan daftar proyek unggulan.",
+    period: "Sekarang",
+    title: "D4 Manajemen Informatika — UNESA",
+    desc: "Mempelajari pengembangan web, manajemen informasi, serta merapikan karya dan portofolio pribadi di GitHub @Inhel25.",
   },
   {
     period: "2025",

@@ -19,7 +19,7 @@ const pacifico = Pacifico({
 export const metadata: Metadata = {
   title: "Kristina Ina Helan — Portfolio",
   description:
-    "Portfolio pribadi Kristina Ina Helan (@Inhel25) — Frontend & UI Web Enthusiast, siap untuk peluang magang & kolaborasi.",
+    "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
 };
 
 export default function RootLayout({

@@ -27,8 +27,8 @@ export default function AboutPage() {
           </span>
         </h1>
         <p className="text-sm sm:text-base text-[#547596] leading-relaxed">
-          Profil singkat, ketertarikan di dunia frontend web, dan kesiapan Ina
-          untuk berkontribusi di program magang.
+          Profil singkat, latar belakang studi di {PROFILE.campus}, dan
+          ketertarikan Ina di dunia web & manajemen informasi.
         </p>
       </section>
 
@@ -56,14 +56,15 @@ export default function AboutPage() {
           </div>
           <p className="text-sm sm:text-base text-[#4e7092] leading-relaxed">
             Saya <strong>{PROFILE.fullName}</strong> (biasa dipanggil{" "}
-            {PROFILE.nickname}), tertarik membangun tampilan website yang{" "}
-            <strong>bersih, responsif, dan nyaman digunakan</strong> dengan
-            sentuhan visual biru pastel yang lembut.
+            {PROFILE.nickname}), mahasiswi{" "}
+            <strong>{PROFILE.major}</strong> di{" "}
+            <strong>{PROFILE.campus}</strong>. Tertarik membangun tampilan
+            website yang <strong>bersih, responsif, dan nyaman digunakan</strong>{" "}
+            dengan sentuhan visual biru pastel yang lembut.
           </p>
           <p className="text-sm sm:text-base text-[#4e7092] leading-relaxed">
-            Saat ini terbuka untuk kesempatan <strong>magang (internship)</strong>{" "}
-            di bidang frontend atau UI implementation. Proyek dan progres belajar
-            saya didokumentasikan secara rapi di GitHub{" "}
+            Proyek dan progres belajar saya didokumentasikan secara rapi di
+            GitHub{" "}
             <a
               href={PROFILE.githubUrl}
               target="_blank"
@@ -72,10 +73,11 @@ export default function AboutPage() {
             >
               @{PROFILE.handle}
             </a>
-            .
+            . Selalu terbuka untuk berdiskusi, belajar hal baru, dan
+            berkolaborasi pada proyek yang bermanfaat.
           </p>
           <div className="pt-2 flex flex-wrap gap-2">
-            {PROFILE.internshipFocus.map((focus) => (
+            {PROFILE.focusAreas.map((focus) => (
               <span
                 key={focus}
                 className="px-3 py-1 rounded-full bg-[#edf5ff] text-[#2e6aa8] text-xs font-bold border border-[#d6e9ff]"
