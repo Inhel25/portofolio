@@ -20,7 +20,7 @@ export const PROFILE = {
   name: "Ina Helan",
   nickname: "Ina",
   handle: "Inhel25",
-  avatarUrl: "https://avatars.githubusercontent.com/u/283943936?v=4",
+  avatarUrl: "/web-app-manifest-512x512.png",
   githubUrl: "https://github.com/Inhel25",
   email: "kristina.inahelan@example.com",
   roleHeadline: "D4 Manajemen Informatika • UNESA",
