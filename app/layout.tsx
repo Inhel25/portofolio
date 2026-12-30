@@ -62,7 +62,7 @@ export const metadata: Metadata = {
       "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
     images: [
       {
-        url: absoluteUrl(PROFILE.avatarUrl),
+        url: absoluteUrl(PROFILE.ogImageUrl),
         width: 512,
         height: 512,
         alt: PROFILE.fullName,
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     title: `${PROFILE.fullName} — Portfolio`,
     description:
       "Portfolio pribadi Kristina Ina Helan (@Inhel25), mahasiswi D4 Manajemen Informatika Universitas Negeri Surabaya (UNESA).",
-    images: [absoluteUrl(PROFILE.avatarUrl)],
+    images: [absoluteUrl(PROFILE.ogImageUrl)],
   },
   robots: {
     index: true,

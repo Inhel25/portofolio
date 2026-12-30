@@ -25,6 +25,7 @@ export const PROFILE = {
   nickname: "Ina",
   handle: "Inhel25",
   avatarUrl: "/web-app-manifest-512x512.png",
+  ogImageUrl: "/og-image.png",
   githubUrl: "https://github.com/Inhel25",
   email: "kristina.inahelan@example.com",
   roleHeadline: "D4 Manajemen Informatika • UNESA",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description: `Jelajahi karya web, desain UI, dan statistik GitHub @${PROFILE.handle}.`,
     images: [
       {
-        url: absoluteUrl(PROFILE.avatarUrl),
+        url: absoluteUrl(PROFILE.ogImageUrl),
         width: 512,
         height: 512,
         alt: `Projects ${PROFILE.fullName}`,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: `Projects | ${PROFILE.fullName}`,
     description: `Karya web, desain UI, dan statistik GitHub @${PROFILE.handle}.`,
-    images: [absoluteUrl(PROFILE.avatarUrl)],
+    images: [absoluteUrl(PROFILE.ogImageUrl)],
   },
 };
 

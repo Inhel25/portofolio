@@ -58,7 +58,7 @@ export async function generateMetadata({
       tags: project.tags,
       images: [
         {
-          url: absoluteUrl(PROFILE.avatarUrl),
+          url: absoluteUrl(PROFILE.ogImageUrl),
           width: 512,
           height: 512,
           alt: project.title,
@@ -69,7 +69,7 @@ export async function generateMetadata({
       card: "summary",
       title: `${project.title} | ${PROFILE.fullName}`,
       description: metaDescription,
-      images: [absoluteUrl(PROFILE.avatarUrl)],
+      images: [absoluteUrl(PROFILE.ogImageUrl)],
     },
     robots: {
       index: !project.isPlaceholder,

@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: `Hubungi ${PROFILE.fullName} (@${PROFILE.handle}) lewat email atau GitHub.`,
     images: [
       {
-        url: absoluteUrl(PROFILE.avatarUrl),
+        url: absoluteUrl(PROFILE.ogImageUrl),
         width: 512,
         height: 512,
         alt: `Contact ${PROFILE.fullName}`,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: `Contact | ${PROFILE.fullName}`,
     description: `Hubungi ${PROFILE.fullName} (@${PROFILE.handle}) lewat email atau GitHub.`,
-    images: [absoluteUrl(PROFILE.avatarUrl)],
+    images: [absoluteUrl(PROFILE.ogImageUrl)],
   },
 };
 

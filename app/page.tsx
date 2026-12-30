@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: `Portfolio pribadi ${PROFILE.fullName} (@${PROFILE.handle}), mahasiswi ${PROFILE.major} ${PROFILE.campus}.`,
     images: [
       {
-        url: absoluteUrl(PROFILE.avatarUrl),
+        url: absoluteUrl(PROFILE.ogImageUrl),
         width: 512,
         height: 512,
         alt: PROFILE.fullName,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: `${PROFILE.fullName} — Portfolio`,
     description: `Portfolio pribadi ${PROFILE.fullName} (@${PROFILE.handle}), mahasiswi ${PROFILE.major} ${PROFILE.campus}.`,
-    images: [absoluteUrl(PROFILE.avatarUrl)],
+    images: [absoluteUrl(PROFILE.ogImageUrl)],
   },
 };
 

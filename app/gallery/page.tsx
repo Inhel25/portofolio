@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: `Scrapbook & moodboard desain biru pastel milik ${PROFILE.fullName}.`,
     images: [
       {
-        url: absoluteUrl(PROFILE.avatarUrl),
+        url: absoluteUrl(PROFILE.ogImageUrl),
         width: 512,
         height: 512,
         alt: `Gallery ${PROFILE.fullName}`,
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: `Gallery | ${PROFILE.fullName}`,
     description: `Scrapbook & moodboard desain biru pastel milik ${PROFILE.fullName}.`,
-    images: [absoluteUrl(PROFILE.avatarUrl)],
+    images: [absoluteUrl(PROFILE.ogImageUrl)],
   },
 };
 
