@@ -35,8 +35,8 @@ export default function AboutPage() {
       {/* Bento Bio + Favorites */}
       <section className="grid md:grid-cols-12 gap-5">
         <div className="md:col-span-7 cute-card rounded-3xl p-7 space-y-5">
-          <div className="flex items-center gap-4">
-            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] shadow-md shrink-0">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+            <div className="w-28 h-28 sm:w-36 sm:h-36 rounded-full p-1.5 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] shadow-lg shrink-0 mx-auto sm:mx-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={PROFILE.avatarUrl}
@@ -44,7 +44,7 @@ export default function AboutPage() {
                 className="w-full h-full rounded-full object-cover bg-white"
               />
             </div>
-            <div className="space-y-1">
+            <div className="space-y-1.5 text-center sm:text-left">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#edf5ff] text-[#2e6aa8] text-xs font-bold">
                 <CloudIcon className="w-3.5 h-3.5" />
                 <span>Halo! Aku {PROFILE.nickname}</span>
