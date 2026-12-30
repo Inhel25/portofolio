@@ -3,10 +3,10 @@ import FunFactCard from "@/components/FunFactCard";
 import {
   FAVORITES,
   FUN_FACTS,
-  MOOD_METERS,
   PROFILE,
   SKILLS,
   TIMELINE,
+  WORK_STRENGTHS,
 } from "@/lib/data";
 
 export default function AboutPage() {
@@ -18,17 +18,17 @@ export default function AboutPage() {
           About Me
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold text-[#1f3b5c]">
-          Kenalan lebih dekat sama{" "}
+          Kenalan lebih dekat dengan{" "}
           <span
             className="text-[#3579c2] font-normal"
             style={{ fontFamily: "var(--font-pacifico)" }}
           >
-            Ina Helan
+            {PROFILE.fullName}
           </span>
         </h1>
         <p className="text-sm sm:text-base text-[#547596] leading-relaxed">
-          Sedikit cerita tentang kesukaan, proses belajar, dan hal-hal kecil
-          yang bikin Ina semangat ngulik di GitHub.
+          Profil singkat, ketertarikan di dunia frontend web, dan kesiapan Ina
+          untuk berkontribusi di program magang.
         </p>
       </section>
 
@@ -55,13 +55,15 @@ export default function AboutPage() {
             </div>
           </div>
           <p className="text-sm sm:text-base text-[#4e7092] leading-relaxed">
-            Aku suka dunia web karena terasa seperti menyusun kamar impian: bisa
-            diatur biar rapi, nyaman dilihat, dan punya sentuhan kepribadian
-            sendiri. Warna favoritku biru pastel — adem, bersih, dan tetap
-            terlihat imut.
+            Saya <strong>{PROFILE.fullName}</strong> (biasa dipanggil{" "}
+            {PROFILE.nickname}), tertarik membangun tampilan website yang{" "}
+            <strong>bersih, responsif, dan nyaman digunakan</strong> dengan
+            sentuhan visual biru pastel yang lembut.
           </p>
           <p className="text-sm sm:text-base text-[#4e7092] leading-relaxed">
-            Di GitHub{" "}
+            Saat ini terbuka untuk kesempatan <strong>magang (internship)</strong>{" "}
+            di bidang frontend atau UI implementation. Proyek dan progres belajar
+            saya didokumentasikan secara rapi di GitHub{" "}
             <a
               href={PROFILE.githubUrl}
               target="_blank"
@@ -70,9 +72,18 @@ export default function AboutPage() {
             >
               @{PROFILE.handle}
             </a>
-            , aku menyimpan eksperimen kecil, tampilan UI, dan proyek belajar
-            dari nol. Pelan-pelan aja, yang penting konsisten dan happy!
+            .
           </p>
+          <div className="pt-2 flex flex-wrap gap-2">
+            {PROFILE.internshipFocus.map((focus) => (
+              <span
+                key={focus}
+                className="px-3 py-1 rounded-full bg-[#edf5ff] text-[#2e6aa8] text-xs font-bold border border-[#d6e9ff]"
+              >
+                {focus}
+              </span>
+            ))}
+          </div>
         </div>
 
         <div className="md:col-span-5 cute-card rounded-3xl p-7">
@@ -146,11 +157,11 @@ export default function AboutPage() {
           <div className="flex items-center gap-2 mb-5">
             <HeartIcon className="w-5 h-5 text-[#4f94e2] fill-[#c7e4ff]" />
             <h2 className="text-lg font-bold text-[#1f3b5c]">
-              Mood & Coding Meter
+              Nilai & Vibe Kerja
             </h2>
           </div>
           <div className="space-y-4">
-            {MOOD_METERS.map((meter) => (
+            {WORK_STRENGTHS.map((meter) => (
               <div key={meter.label}>
                 <div className="flex justify-between text-xs font-bold text-[#35628f] mb-1.5">
                   <span>{meter.label}</span>

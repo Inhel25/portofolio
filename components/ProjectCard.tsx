@@ -26,8 +26,8 @@ export default function ProjectCard({ project }: { project: ProjectItem }) {
         <div className="w-14 h-14 rounded-2xl bg-white/80 backdrop-blur border border-white shadow-[0_8px_20px_-8px_rgba(79,148,226,0.35)] flex items-center justify-center text-[#4a90d9]">
           <CloudIcon className="w-7 h-7" />
         </div>
-        <span className="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-white/80 text-[11px] font-bold text-[#3a75b5]">
-          {project.category}
+        <span className="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-white/85 text-[11px] font-bold text-[#3a75b5]">
+          {project.isPlaceholder ? "Draft Slot" : project.category}
         </span>
       </div>
 
@@ -36,6 +36,11 @@ export default function ProjectCard({ project }: { project: ProjectItem }) {
         <h3 className="text-lg font-bold text-[#1f3b5c] leading-snug">
           {project.title}
         </h3>
+        {project.role && (
+          <p className="mt-0.5 text-xs font-bold text-[#5d96d6]">
+            {project.role}
+          </p>
+        )}
         <p className="mt-2 text-sm text-[#547596] leading-relaxed flex-1">
           {project.description}
         </p>

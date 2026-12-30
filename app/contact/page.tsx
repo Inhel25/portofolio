@@ -9,17 +9,17 @@ export default function ContactPage() {
           Contact
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold text-[#1f3b5c]">
-          Yuk Sapa{" "}
+          Hubungi{" "}
           <span
             className="text-[#3579c2] font-normal"
             style={{ fontFamily: "var(--font-pacifico)" }}
           >
-            Ina Helan
+            Kristina Ina Helan
           </span>
         </h1>
         <p className="text-sm sm:text-base text-[#547596] leading-relaxed">
-          Kirim pesan singkat lewat kartu pos di bawah atau mampir langsung ke
-          GitHub Ina.
+          Terbuka untuk informasi program magang, kolaborasi project web, atau
+          diskusi ringan seputar frontend.
         </p>
       </section>
 

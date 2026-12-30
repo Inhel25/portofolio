@@ -14,8 +14,9 @@ export default function ProjectsPage() {
           Karya Kecil yang Ina Bangun
         </h1>
         <p className="text-sm sm:text-base text-[#547596] leading-relaxed">
-          Kumpulan eksperimen web, desain bernuansa biru pastel, dan project
-          yang tersimpan rapi di GitHub.
+          Kumpulan proyek dan ruang slot yang siap dilengkapi daftar karya asli{" "}
+          <span className="font-bold text-[#2d69a6]">{PROFILE.fullName}</span>{" "}
+          (edit di <code className="text-xs px-1.5 py-0.5 rounded bg-[#edf5ff] text-[#2e6aa8]">lib/data.ts</code>).
         </p>
       </section>
 

@@ -8,7 +8,7 @@ import {
   MailIcon,
 } from "@/components/Icons";
 import ProjectCard from "@/components/ProjectCard";
-import { MOOD_METERS, PROFILE, PROJECTS, SKILLS } from "@/lib/data";
+import { PROFILE, PROJECTS, SKILLS, WORK_STRENGTHS } from "@/lib/data";
 
 export default function HomePage() {
   const featured = PROJECTS.filter((p) => p.featured).slice(0, 3);
@@ -35,7 +35,7 @@ export default function HomePage() {
 
               <div>
                 <p className="text-sm sm:text-base font-semibold text-[#5a82aa]">
-                  Haii, selamat datang di dunia kecil
+                  Haii, aku <span className="font-bold text-[#2d69a6]">{PROFILE.fullName}</span>
                 </p>
                 <h1
                   className="mt-1 text-5xl sm:text-6xl text-[#2d69a6] leading-tight"
@@ -43,14 +43,16 @@ export default function HomePage() {
                 >
                   {PROFILE.name}
                 </h1>
+                <p className="mt-2 text-xs sm:text-sm font-bold uppercase tracking-widest text-[#5d96d6]">
+                  {PROFILE.roleHeadline}
+                </p>
               </div>
 
               <p className="text-base sm:text-lg text-[#4c6f91] max-w-xl mx-auto md:mx-0 leading-relaxed font-medium">
-                Suka bikin tampilan web yang{" "}
-                <span className="font-bold text-[#2d69a6]">modern, rapi, dan tetap imut</span>{" "}
-                dengan nuansa biru pastel. Pelan-pelan ngulik kode dan merapikan
-                karya di GitHub{" "}
-                <span className="font-bold text-[#3f84d4]">@{PROFILE.handle}</span>.
+                Fokus membangun tampilan web yang{" "}
+                <span className="font-bold text-[#2d69a6]">modern, responsif, rapi, dan tetap manis</span>.
+                Antusias berkontribusi dalam tim dan siap berkembang melalui
+                kesempatan <span className="font-bold text-[#3f84d4]">magang / internship</span>.
               </p>
 
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">
@@ -61,13 +63,13 @@ export default function HomePage() {
                   <span>Lihat Karyaku</span>
                   <ArrowRightIcon className="w-4 h-4" />
                 </Link>
-                <Link
-                  href="/contact"
-                  className="squishy-btn inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#2d69a6] font-bold text-sm border border-[#cde3fc] hover:bg-[#f0f7ff]"
-                >
-                  <MailIcon className="w-4 h-4" />
-                  <span>Sapa Ina</span>
-                </Link>
+            <Link
+              href="/contact"
+              className="squishy-btn inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#2d69a6] font-bold text-sm border border-[#cde3fc] hover:bg-[#f0f7ff]"
+            >
+              <MailIcon className="w-4 h-4" />
+              <span>Hubungi Ina</span>
+            </Link>
               </div>
             </div>
 
@@ -176,14 +178,14 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Mood Meter Card */}
+          {/* Work Strengths Card */}
           <div className="cute-card cute-card-hover rounded-3xl p-6">
             <span className="inline-flex items-center justify-center w-10 h-10 rounded-2xl bg-[#eaf4ff] text-[#4a90d9] mb-4">
               <HeartIcon className="w-5 h-5 fill-[#c7e4ff]" />
             </span>
-            <h3 className="text-lg font-bold text-[#1f3b5c]">Mood Meter</h3>
+            <h3 className="text-lg font-bold text-[#1f3b5c]">Nilai & Etos Kerja</h3>
             <div className="mt-4 space-y-3">
-              {MOOD_METERS.slice(0, 3).map((meter) => (
+              {WORK_STRENGTHS.slice(0, 3).map((meter) => (
                 <div key={meter.label}>
                   <div className="flex justify-between text-xs font-bold text-[#3f6790] mb-1">
                     <span>{meter.label}</span>

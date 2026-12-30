@@ -5,47 +5,45 @@ export interface ProjectItem {
   title: string;
   category: Exclude<ProjectCategory, "All">;
   description: string;
+  role?: string;
   tags: string[];
   repoUrl: string;
   demoUrl?: string;
   year: string;
   accent: string;
   featured?: boolean;
+  isPlaceholder?: boolean;
 }
 
 export const PROFILE = {
+  fullName: "Kristina Ina Helan",
   name: "Ina Helan",
-  nickname: "Ina / Inhel",
+  nickname: "Ina",
   handle: "Inhel25",
   avatarUrl: "https://avatars.githubusercontent.com/u/283943936?v=4",
   githubUrl: "https://github.com/Inhel25",
-  email: "inahelan.hello@example.com",
-  tagline: "Tiny commits, soft blue vibes, big dreams.",
-  status: "Open to collaborate",
+  email: "kristina.inahelan@example.com",
+  roleHeadline: "Frontend & UI Web Enthusiast",
+  tagline: "Rapi, komunikatif, dan selalu antusias belajar hal baru.",
+  status: "Open for Internship (Magang)",
   location: "Indonesia",
+  internshipFocus: [
+    "Frontend Web Development",
+    "UI/UX Implementation",
+    "Landing Page & Responsive Design",
+  ],
+  availability: "Tersedia untuk program magang (remote / hybrid / onsite)",
 };
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "inhel-readme",
-    title: "GitHub Profile README",
-    category: "Design",
-    description:
-      "Halaman profil GitHub bertema biru pastel lengkap dengan typing animation, badge lembut, dan kartu statistik interaktif.",
-    tags: ["Markdown", "SVG", "GitHub"],
-    repoUrl: "https://github.com/Inhel25/inhel25",
-    demoUrl: "https://github.com/Inhel25",
-    year: "2026",
-    accent: "from-[#dff1ff] to-[#b8ddff]",
-    featured: true,
-  },
-  {
     id: "blue-portfolio",
-    title: "Ina's Blue Portfolio",
+    title: "Personal Portfolio Website",
     category: "Web",
+    role: "Design & Frontend Development",
     description:
-      "Website portfolio pribadi bernuansa modern cute menggunakan Next.js, Tailwind CSS v4, dan DaisyUI tema biru pastel.",
-    tags: ["Next.js", "Tailwind", "DaisyUI"],
+      "Website portfolio pribadi responsif untuk Kristina Ina Helan menggunakan Next.js App Router, Tailwind CSS v4, dan DaisyUI dengan desain modern biru pastel.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "DaisyUI"],
     repoUrl: "https://github.com/Inhel25/portofolio",
     demoUrl: "/",
     year: "2026",
@@ -53,114 +51,123 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
   },
   {
-    id: "cloud-notes",
-    title: "Cloud Notes UI",
-    category: "Mini App",
+    id: "inhel-readme",
+    title: "GitHub Profile README",
+    category: "Design",
+    role: "Visual Layout & Documentation",
     description:
-      "Konsep aplikasi catatan ringan bergaya kartu awan dengan kategori warna biru tenang dan pencarian cepat.",
-    tags: ["React", "TypeScript", "UI"],
+      "Halaman profil GitHub @Inhel25 yang terstruktur dan personal, menampilkan identitas visual biru pastel, typing header, serta kartu statistik GitHub.",
+    tags: ["Markdown", "SVG", "Git & GitHub"],
+    repoUrl: "https://github.com/Inhel25/inhel25",
+    demoUrl: "https://github.com/Inhel25",
+    year: "2026",
+    accent: "from-[#dff1ff] to-[#b8ddff]",
+    featured: true,
+  },
+  {
+    id: "slot-project-1",
+    title: "Project Slot #1 — Web App",
+    category: "Web",
+    role: "Siap Diisi Karya Asli",
+    description:
+      "Ruang untuk menampilkan proyek aplikasi web, tugas kuliah, atau studi kasus utama (masalah, solusi, tech stack, dan hasil).",
+    tags: ["HTML", "CSS", "JavaScript"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",
     accent: "from-[#e6f3ff] to-[#c7e4ff]",
     featured: true,
+    isPlaceholder: true,
   },
   {
-    id: "mood-tracker",
-    title: "Daily Mood Meter",
-    category: "Mini App",
-    description:
-      "Widget sederhana untuk mencatat mood harian, level energi, dan target kecil supaya setiap hari terasa lebih ringan.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    repoUrl: "https://github.com/Inhel25",
-    year: "2026",
-    accent: "from-[#dceeff] to-[#b5dbff]",
-  },
-  {
-    id: "pastel-kit",
-    title: "Soft Blue Component Kit",
+    id: "slot-project-2",
+    title: "Project Slot #2 — UI / Design",
     category: "Design",
+    role: "Siap Diisi Karya Asli",
     description:
-      "Kumpulan tombol squishy, pill badges, dan kartu membulat dengan shadow biru halus untuk eksperimen desain web.",
-    tags: ["Figma", "CSS", "DaisyUI"],
+      "Ruang untuk menampilkan eksplorasi desain antarmuka, wireframe, atau redesign halaman yang pernah dikerjakan.",
+    tags: ["Figma", "Responsive UI"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",
     accent: "from-[#e3f2ff] to-[#c2e0ff]",
+    isPlaceholder: true,
   },
   {
-    id: "reading-shelf",
-    title: "Mini Reading List",
-    category: "Web",
+    id: "slot-project-3",
+    title: "Project Slot #3 — Mini App",
+    category: "Mini App",
+    role: "Siap Diisi Karya Asli",
     description:
-      "Halaman rak bacaan minimalis untuk menyimpan rekomendasi artikel, tutorial coding, dan catatan belajar.",
-    tags: ["Next.js", "CSS", "Responsive"],
+      "Ruang untuk proyek kecil interaktif seperti to-do list, catatan, kalkulator, atau eksperimen API publik.",
+    tags: ["React", "TypeScript", "API"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",
-    accent: "from-[#d8ecff] to-[#b0d8ff]",
+    accent: "from-[#dceeff] to-[#b5dbff]",
+    isPlaceholder: true,
   },
 ];
 
 export const SKILLS = [
-  { name: "HTML & CSS", level: 88 },
-  { name: "Tailwind CSS", level: 82 },
+  { name: "HTML5 & CSS3", level: 88 },
+  { name: "Tailwind CSS", level: 84 },
   { name: "JavaScript", level: 74 },
   { name: "React & Next.js", level: 70 },
-  { name: "DaisyUI", level: 84 },
+  { name: "DaisyUI / Component Lib", level: 82 },
   { name: "Git & GitHub", level: 80 },
 ];
 
-export const MOOD_METERS = [
-  { label: "Keimutan", value: 100, note: "gak bisa ditawar" },
-  { label: "Semangat Ngulik", value: 85, note: "asal ada es kopi" },
-  { label: "Rasa Tenang", value: 92, note: "berkat biru pastel" },
-  { label: "Rapi & Teliti", value: 88, note: "biar kode adem" },
+export const WORK_STRENGTHS = [
+  { label: "Rapi & Detail", value: 92, note: "konsisten di UI" },
+  { label: "Cepat Belajar", value: 90, note: "terbuka feedback" },
+  { label: "Komunikatif", value: 88, note: "siap kerja tim" },
+  { label: "Blue Vibes", value: 100, note: "tetap tenang & positif" },
 ];
 
 export const FAVORITES = [
-  { category: "Warna", value: "Biru pastel, baby blue, sky blue, putih awan" },
-  { category: "Cemilan", value: "Dessert manis, cokelat, & minuman dingin" },
-  { category: "Hewan", value: "Kucing & kelinci gembul" },
-  { category: "Momen GitHub", value: "First commit, repo rapi, push tanpa conflict" },
-  { category: "Motto", value: "Tiny commits, calm heart, bright mind." },
+  { category: "Nama Lengkap", value: "Kristina Ina Helan" },
+  { category: "Warna Favorit", value: "Biru pastel, baby blue, sky blue" },
+  { category: "Minat Utama", value: "Frontend Web & UI Implementation" },
+  { category: "Prinsip Kerja", value: "Rapi, tepat waktu, & terbuka revisi" },
+  { category: "Motto", value: "Tiny commits, steady growth, clear result." },
 ];
 
 export const FUN_FACTS = [
   {
-    front: "Reaksi saat push berhasil",
-    back: "Langsung senyum-senyum sendiri sambil ngecek kotak ijo di GitHub.",
+    front: "Saat menghadapi revisi atau feedback",
+    back: "Justru senang karena bisa lihat sudut pandang baru dan bikin hasilnya makin rapi.",
   },
   {
-    front: "Kenapa suka warna biru?",
-    back: "Rasanya adem kayak langit sore & bikin tampilan web terlihat bersih.",
+    front: "Kenapa suka warna biru pastel?",
+    back: "Memberi kesan tenang, bersih, profesional, dan tetap punya sentuhan manis.",
   },
   {
-    front: "Prinsip saat ketemu bug",
-    back: "Tarik napas dulu, minum yang dingin, baru cari baris yang nakal.",
+    front: "Momen paling memuaskan saat ngoding",
+    back: "Saat layout tampil rapi di HP & desktop lalu `git push` berhasil tanpa error.",
   },
 ];
 
 export const TIMELINE = [
   {
-    period: "2026",
-    title: "Merapikan GitHub & Portfolio",
-    desc: "Membuat README profil @Inhel25 bertema biru pastel dan website portfolio pribadi dengan Next.js + DaisyUI.",
+    period: "2026 — Sekarang",
+    title: "Persiapan Magang & Penguatan Portfolio",
+    desc: "Membangun portfolio pribadi Kristina Ina Helan dengan Next.js + Tailwind CSS + DaisyUI, merapikan GitHub @Inhel25, dan menyiapkan daftar proyek unggulan.",
   },
   {
     period: "2025",
-    title: "Eksplorasi Frontend & UI Cute",
-    desc: "Belajar layout responsif, Tailwind CSS, tipografi lembut, dan komponen interaktif yang nyaman digunakan.",
+    title: "Eksplorasi Frontend Modern",
+    desc: "Mempelajari pembuatan antarmuka responsif, reusable component, styling modern, dan alur kolaborasi dasar dengan Git & GitHub.",
   },
   {
-    period: "Awal Mula",
-    title: "Langkah Pertama di Dunia Web",
-    desc: "Mulai dari HTML & CSS sederhana, jatuh cinta dengan momen saat desain di kepala berubah jadi halaman nyata.",
+    period: "Awal Belajar",
+    title: "Dasar Pemrograman Web",
+    desc: "Memulai dari HTML & CSS sederhana serta melatih ketelitian dalam menerjemahkan desain menjadi halaman web yang nyaman dipakai.",
   },
 ];
 
 export const GALLERY_ITEMS = [
   {
     id: "g1",
-    title: "Sky Palette Study",
-    caption: "Eksperimen gradasi biru pastel dan bayangan lembut.",
+    title: "Sky Palette System",
+    caption: "Sistem warna biru pastel dengan kontras teks nyaman dibaca.",
     date: "Des 2026",
     tilt: "-rotate-2",
     gradient: "from-[#e6f4ff] via-[#c7e4ff] to-[#9fceff]",
@@ -168,8 +175,8 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g2",
-    title: "Rounded Card Mood",
-    caption: "Koleksi sudut membulat 24px dengan hairline border.",
+    title: "Rounded Card System",
+    caption: "Komponen kartu sudut 24px dengan border halus & shadow biru.",
     date: "Des 2026",
     tilt: "rotate-1",
     gradient: "from-[#edf6ff] via-[#d4ebff] to-[#b5dbff]",
@@ -177,8 +184,8 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g3",
-    title: "README Banner Blue",
-    caption: "Wave header biru tenang untuk halaman profil @Inhel25.",
+    title: "GitHub Profile Banner",
+    caption: "Header gelombang biru pastel untuk halaman profil @Inhel25.",
     date: "Des 2026",
     tilt: "rotate-2",
     gradient: "from-[#d8ecff] via-[#b8ddff] to-[#8fc6fc]",
@@ -186,8 +193,8 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g4",
-    title: "Soft Button Lab",
-    caption: "Tombol squishy dengan pantulan halus saat disentuh.",
+    title: "Interactive Buttons",
+    caption: "Tombol dengan transisi halus dan respons klik yang ramah.",
     date: "Des 2026",
     tilt: "-rotate-1",
     gradient: "from-[#e1f1ff] via-[#cce6ff] to-[#a6d2ff]",
@@ -195,17 +202,17 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "g5",
-    title: "Cloud Desk Vibes",
-    caption: "Moodboard workspace bersih ditemani secangkir kopi.",
+    title: "Clean Layout Study",
+    caption: "Eksplorasi tata letak bento grid yang rapi dan mudah dipindai.",
     date: "Nov 2026",
     tilt: "rotate-2",
     gradient: "from-[#eff7ff] via-[#d7ebff] to-[#b9dcff]",
-    label: "Vibes",
+    label: "Layout",
   },
   {
     id: "g6",
     title: "Typography Pairing",
-    caption: "Perpaduan Pacifico untuk aksen & Quicksand untuk isi.",
+    caption: "Perpaduan Pacifico sebagai aksen nama & Quicksand untuk isi.",
     date: "Nov 2026",
     tilt: "-rotate-2",
     gradient: "from-[#dceeff] via-[#bedeff] to-[#98cbff]",
