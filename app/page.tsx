@@ -87,8 +87,13 @@ export default function HomePage() {
                 {/* Soft Frame */}
                 <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-[2.5rem] rotate-2 bg-gradient-to-br from-[#e2f1ff] via-[#c7e4ff] to-[#98cbff] p-2.5 shadow-[0_20px_50px_-18px_rgba(79,148,226,0.45)]">
                   <div className="w-full h-full rounded-[2rem] -rotate-2 bg-white/90 border border-white flex flex-col items-center justify-center p-6 text-center">
-                    <div className="w-20 h-20 rounded-full bg-gradient-to-br from-[#dceeff] to-[#a9d4ff] flex items-center justify-center text-[#2c66a3] mb-3 shadow-inner">
-                      <CloudIcon className="w-10 h-10" />
+                    <div className="w-28 h-28 rounded-full p-1 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] mb-3 shadow-md">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={PROFILE.avatarUrl}
+                        alt={PROFILE.name}
+                        className="w-full h-full rounded-full object-cover bg-white"
+                      />
                     </div>
                     <p
                       className="text-2xl text-[#2d69a6]"

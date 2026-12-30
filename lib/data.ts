@@ -17,6 +17,7 @@ export const PROFILE = {
   name: "Ina Helan",
   nickname: "Ina / Inhel",
   handle: "Inhel25",
+  avatarUrl: "https://avatars.githubusercontent.com/u/283943936?v=4",
   githubUrl: "https://github.com/Inhel25",
   email: "inahelan.hello@example.com",
   tagline: "Tiny commits, soft blue vibes, big dreams.",
