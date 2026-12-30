@@ -31,8 +31,16 @@ export default function RootLayout({
     <html
       lang="id"
       data-theme="inablue"
+      suppressHydrationWarning
       className={`${quicksand.variable} ${pacifico.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem('ina-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'inadark':'inablue';}document.documentElement.setAttribute('data-theme',t);}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col font-sans text-[#1f3b5c]">
         <Navbar />
         <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">

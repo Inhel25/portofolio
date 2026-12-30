@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @plugin "daisyui" {
-  themes: inablue --default;
+  themes: inablue --default, inadark;
 }
 
 @plugin "daisyui/theme" {
@@ -28,6 +28,41 @@
   --color-warning-content: #173a5e;
   --color-error: #d87fa3;
   --color-error-content: #ffffff;
+  --radius-selector: 9999px;
+  --radius-field: 1rem;
+  --radius-box: 1.5rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "inadark";
+  default: false;
+  prefersdark: true;
+  color-scheme: "dark";
+  --color-base-100: #0f1b2e;
+  --color-base-200: #16263f;
+  --color-base-300: #223859;
+  --color-base-content: #e6f1ff;
+  --color-primary: #6fb2f7;
+  --color-primary-content: #0c192b;
+  --color-secondary: #3a6494;
+  --color-secondary-content: #e6f1ff;
+  --color-accent: #8cc4ff;
+  --color-accent-content: #0c192b;
+  --color-neutral: #1a2e4a;
+  --color-neutral-content: #dcecff;
+  --color-info: #6fb2f7;
+  --color-info-content: #0c192b;
+  --color-success: #64c7ad;
+  --color-success-content: #0c192b;
+  --color-warning: #92bceb;
+  --color-warning-content: #0c192b;
+  --color-error: #e091b2;
+  --color-error-content: #0c192b;
   --radius-selector: 9999px;
   --radius-field: 1rem;
   --radius-box: 1.5rem;
@@ -108,4 +143,141 @@ body {
 
 .animate-float-delayed {
   animation: floatSlow 6s ease-in-out 1.2s infinite;
+}
+
+/* =========================================================
+   Dreamy Midnight-Blue Dark Mode ([data-theme="inadark"])
+   ========================================================= */
+[data-theme="inadark"] body {
+  background-color: #0e1a2c;
+  background-image:
+    radial-gradient(at 10% 10%, rgba(79, 148, 226, 0.22) 0px, transparent 50%),
+    radial-gradient(at 90% 15%, rgba(111, 179, 242, 0.16) 0px, transparent 48%),
+    radial-gradient(at 50% 85%, rgba(56, 114, 184, 0.18) 0px, transparent 55%);
+  color: #e6f1ff;
+}
+
+[data-theme="inadark"] .cute-card {
+  background: rgba(20, 35, 58, 0.82);
+  border-color: #274269;
+  box-shadow: 0 14px 36px -14px rgba(5, 12, 24, 0.65);
+}
+
+[data-theme="inadark"] .cute-card-hover:hover {
+  border-color: #4f8ad0;
+  box-shadow: 0 20px 44px -16px rgba(10, 24, 48, 0.82);
+}
+
+[data-theme="inadark"] .soft-grid-pattern {
+  background-image: radial-gradient(rgba(142, 197, 252, 0.14) 1.25px, transparent 1.25px);
+}
+
+[data-theme="inadark"] nav {
+  background: rgba(18, 32, 53, 0.85) !important;
+  border-color: #274269 !important;
+  box-shadow: 0 12px 32px -12px rgba(4, 10, 20, 0.7) !important;
+}
+
+[data-theme="inadark"] .theme-toggle {
+  background: #1a2f4f !important;
+  border-color: #2d4c78 !important;
+  color: #9ecbff !important;
+}
+
+[data-theme="inadark"] footer svg {
+  fill: #132238 !important;
+}
+
+[data-theme="inadark"] footer > div:last-child {
+  background: #132238 !important;
+}
+
+/* Text colors */
+[data-theme="inadark"] .text-\[\#1f3b5c\],
+[data-theme="inadark"] .text-\[\#24486f\] {
+  color: #e8f3ff !important;
+}
+
+[data-theme="inadark"] .text-\[\#2d69a6\],
+[data-theme="inadark"] .text-\[\#2c66a3\],
+[data-theme="inadark"] .text-\[\#2b629e\],
+[data-theme="inadark"] .text-\[\#2863a3\],
+[data-theme="inadark"] .text-\[\#2e6aa8\],
+[data-theme="inadark"] .text-\[\#2f6ba8\],
+[data-theme="inadark"] .text-\[\#3579c2\],
+[data-theme="inadark"] .text-\[\#356ea8\],
+[data-theme="inadark"] .text-\[\#35628f\],
+[data-theme="inadark"] .text-\[\#386694\],
+[data-theme="inadark"] .text-\[\#3a75b5\] {
+  color: #92c8ff !important;
+}
+
+[data-theme="inadark"] .text-\[\#4c6f91\],
+[data-theme="inadark"] .text-\[\#4e7092\],
+[data-theme="inadark"] .text-\[\#4e7399\],
+[data-theme="inadark"] .text-\[\#517294\],
+[data-theme="inadark"] .text-\[\#547596\],
+[data-theme="inadark"] .text-\[\#5a82aa\],
+[data-theme="inadark"] .text-\[\#5b87b4\],
+[data-theme="inadark"] .text-\[\#5d89b5\],
+[data-theme="inadark"] .text-\[\#6488ad\],
+[data-theme="inadark"] .text-\[\#6489b0\],
+[data-theme="inadark"] .text-\[\#6a90b8\],
+[data-theme="inadark"] .text-\[\#6c92b8\] {
+  color: #a7c3e2 !important;
+}
+
+/* Soft surfaces */
+[data-theme="inadark"] .bg-white,
+[data-theme="inadark"] .bg-white\/90,
+[data-theme="inadark"] .bg-white\/95,
+[data-theme="inadark"] .bg-white\/85,
+[data-theme="inadark"] .bg-white\/80,
+[data-theme="inadark"] .bg-white\/75 {
+  background-color: #16263f !important;
+}
+
+[data-theme="inadark"] .bg-\[\#edf5ff\],
+[data-theme="inadark"] .bg-\[\#eaf4ff\],
+[data-theme="inadark"] .bg-\[\#e8f3ff\],
+[data-theme="inadark"] .bg-\[\#e6f2ff\],
+[data-theme="inadark"] .bg-\[\#e3f1ff\],
+[data-theme="inadark"] .bg-\[\#f0f7ff\],
+[data-theme="inadark"] .bg-\[\#f2f8ff\],
+[data-theme="inadark"] .bg-\[\#f5faff\] {
+  background-color: #1c3150 !important;
+}
+
+/* Borders */
+[data-theme="inadark"] .border-white,
+[data-theme="inadark"] .border-\[\#d6e9ff\],
+[data-theme="inadark"] .border-\[\#d9ecff\],
+[data-theme="inadark"] .border-\[\#cde3fc\],
+[data-theme="inadark"] .border-\[\#ddeeff\],
+[data-theme="inadark"] .border-\[\#ebf4ff\],
+[data-theme="inadark"] .border-\[\#a9d2ff\] {
+  border-color: #2b4973 !important;
+}
+
+/* Soft hover states */
+[data-theme="inadark"] .hover\:bg-\[\#f0f7ff\]:hover,
+[data-theme="inadark"] .hover\:bg-\[\#edf5ff\]:hover,
+[data-theme="inadark"] .hover\:bg-\[\#dceeff\]:hover {
+  background-color: #243e66 !important;
+}
+
+/* Project / Gallery header subtle dark tint */
+[data-theme="inadark"] .soft-grid-pattern.bg-gradient-to-br {
+  filter: brightness(0.78) saturate(0.95);
+}
+
+/* Form inputs in dark mode */
+[data-theme="inadark"] input,
+[data-theme="inadark"] textarea {
+  color: #e8f3ff !important;
+}
+
+[data-theme="inadark"] input::placeholder,
+[data-theme="inadark"] textarea::placeholder {
+  color: #7999bd !important;
 }

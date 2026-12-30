@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { CloudIcon, GitHubIcon } from "@/components/Icons";
+import ThemeToggle from "@/components/ThemeToggle";
 import { PROFILE } from "@/lib/data";
 
 const NAV_LINKS = [
@@ -64,6 +65,8 @@ export default function Navbar() {
 
         {/* Right Actions */}
         <div className="flex items-center gap-2">
+          <ThemeToggle />
+
           <a
             href={PROFILE.githubUrl}
             target="_blank"
