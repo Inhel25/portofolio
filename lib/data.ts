@@ -5,6 +5,10 @@ export interface ProjectItem {
   title: string;
   category: Exclude<ProjectCategory, "All">;
   description: string;
+  overview: string;
+  goal: string;
+  solution: string;
+  highlights: string[];
   role?: string;
   tags: string[];
   repoUrl: string;
@@ -44,6 +48,18 @@ export const PROJECTS: ProjectItem[] = [
     role: "Design & Frontend Development",
     description:
       "Website portfolio pribadi responsif untuk Kristina Ina Helan menggunakan Next.js App Router, Tailwind CSS v4, dan DaisyUI dengan desain modern biru pastel.",
+    overview:
+      "Website portfolio pribadi yang dirancang untuk memperkenalkan profil, latar belakang studi D4 Manajemen Informatika UNESA, serta dokumentasi karya Kristina Ina Helan dalam tampilan modern yang tetap hangat dan imut.",
+    goal:
+      "Menyediakan satu pusat identitas digital yang rapi, cepat diakses di berbagai ukuran layar, dan mudah diperbarui seiring bertambahnya proyek baru.",
+    solution:
+      "Membangun arsitektur multi-halaman dengan Next.js App Router, sistem tema light/dark biru pastel menggunakan DaisyUI v5 + Tailwind CSS v4, serta data terpusat di lib/data.ts.",
+    highlights: [
+      "Tema biru pastel Light & Dark Mode yang tersimpan otomatis di browser",
+      "5 halaman terstruktur: Home, About, Projects, Gallery, dan Contact",
+      "Halaman detail dinamis untuk setiap proyek beserta navigasi antar proyek",
+      "Desain responsif untuk desktop, tablet, dan mobile",
+    ],
     tags: ["Next.js", "TypeScript", "Tailwind", "DaisyUI"],
     repoUrl: "https://github.com/Inhel25/portofolio",
     demoUrl: "/",
@@ -58,6 +74,18 @@ export const PROJECTS: ProjectItem[] = [
     role: "Visual Layout & Documentation",
     description:
       "Halaman profil GitHub @Inhel25 yang terstruktur dan personal, menampilkan identitas visual biru pastel, typing header, serta kartu statistik GitHub.",
+    overview:
+      "Profil GitHub README yang dirancang khusus agar pengunjung langsung mengenal Kristina Ina Helan sekaligus melihat ringkasan aktivitas repository dalam nuansa biru pastel yang serasi.",
+    goal:
+      "Membuat halaman profil GitHub terlihat lebih rapi, ramah, dan mencerminkan karakter visual pemiliknya tanpa mengurangi kejelasan informasi.",
+    solution:
+      "Mengombinasikan banner gelombang pastel, tipografi script Pacifico & Quicksand melalui SVG, badge statistik, serta kartu GitHub stats yang aktif dan mudah dirawat.",
+    highlights: [
+      "Palet biru pastel konsisten tanpa ikon yang bentrok warna",
+      "Judul script Pacifico dipadukan subtitle Quicksand yang bersih",
+      "Menampilkan visitors, followers, stars, GitHub stats, dan streak",
+      "Mudah diubah dan diperluas langsung lewat file README.md",
+    ],
     tags: ["Markdown", "SVG", "Git & GitHub"],
     repoUrl: "https://github.com/Inhel25/inhel25",
     demoUrl: "https://github.com/Inhel25",
@@ -72,6 +100,18 @@ export const PROJECTS: ProjectItem[] = [
     role: "Siap Diisi Karya Asli",
     description:
       "Ruang untuk menampilkan proyek aplikasi web, tugas kuliah, atau studi kasus utama (masalah, solusi, tech stack, dan hasil).",
+    overview:
+      "Slot template ini disiapkan untuk proyek aplikasi web unggulan milik Kristina Ina Helan. Cukup ubah judul, deskripsi, fitur, dan link di lib/data.ts.",
+    goal:
+      "Jelaskan latar belakang atau masalah yang ingin diselesaikan oleh aplikasi web ini.",
+    solution:
+      "Tuliskan pendekatan teknis, alur penggunaan, dan alasan memilih tech stack yang dipakai.",
+    highlights: [
+      "Ringkasan fitur utama #1",
+      "Ringkasan fitur utama #2",
+      "Tautan repository GitHub dan demo aktif (jika ada)",
+      "Dampak atau hal baru yang dipelajari selama pengerjaan",
+    ],
     tags: ["HTML", "CSS", "JavaScript"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",
@@ -86,6 +126,17 @@ export const PROJECTS: ProjectItem[] = [
     role: "Siap Diisi Karya Asli",
     description:
       "Ruang untuk menampilkan eksplorasi desain antarmuka, wireframe, atau redesign halaman yang pernah dikerjakan.",
+    overview:
+      "Slot template untuk menampilkan proses desain UI/UX, mulai dari ide awal, wireframe, hingga tampilan akhir.",
+    goal:
+      "Jelaskan kebutuhan pengguna atau alasan melakukan perancangan / redesign tampilan.",
+    solution:
+      "Ceritakan pemilihan warna, tipografi, hierarki visual, dan prinsip kemudahan penggunaan.",
+    highlights: [
+      "Wireframe atau sketsa konsep awal",
+      "Sistem warna & tipografi yang konsisten",
+      "Tampilan akhir yang responsif untuk mobile & desktop",
+    ],
     tags: ["Figma", "Responsive UI"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",
@@ -99,6 +150,17 @@ export const PROJECTS: ProjectItem[] = [
     role: "Siap Diisi Karya Asli",
     description:
       "Ruang untuk proyek kecil interaktif seperti to-do list, catatan, kalkulator, atau eksperimen API publik.",
+    overview:
+      "Slot template untuk aplikasi kecil atau eksperimen pemrograman yang menunjukkan logika dan interaktivitas frontend.",
+    goal:
+      "Sebutkan fungsi utama mini app dan skill apa yang ingin dilatih lewat proyek ini.",
+    solution:
+      "Uraikan bagaimana state, interaksi pengguna, atau data dari API dikelola dengan rapi.",
+    highlights: [
+      "Interaksi pengguna yang cepat dan jelas",
+      "Kode terstruktur ke dalam komponen kecil yang mudah dibaca",
+      "Menangani kondisi kosong atau error dengan ramah",
+    ],
     tags: ["React", "TypeScript", "API"],
     repoUrl: "https://github.com/Inhel25",
     year: "2026",

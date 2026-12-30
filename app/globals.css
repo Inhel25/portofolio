@@ -194,7 +194,8 @@ body {
 
 /* Text colors */
 [data-theme="inadark"] .text-\[\#1f3b5c\],
-[data-theme="inadark"] .text-\[\#24486f\] {
+[data-theme="inadark"] .text-\[\#24486f\],
+[data-theme="inadark"] .text-\[\#2c537a\] {
   color: #f4f9ff !important;
 }
 

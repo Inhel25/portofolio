@@ -1,9 +1,8 @@
 import Link from "next/link";
-import { CloudIcon, ExternalIcon, GitHubIcon } from "@/components/Icons";
+import { ArrowRightIcon, CloudIcon, GitHubIcon } from "@/components/Icons";
 import type { ProjectItem } from "@/lib/data";
 
 export default function ProjectCard({ project }: { project: ProjectItem }) {
-  const isInternalDemo = project.demoUrl?.startsWith("/");
 
   return (
     <article className="cute-card cute-card-hover rounded-3xl overflow-hidden flex flex-col h-full">
@@ -33,9 +32,12 @@ export default function ProjectCard({ project }: { project: ProjectItem }) {
 
       {/* Content */}
       <div className="p-5 flex-1 flex flex-col">
-        <h3 className="text-lg font-bold text-[#1f3b5c] leading-snug">
+        <Link
+          href={`/projects/${project.id}`}
+          className="text-lg font-bold text-[#1f3b5c] leading-snug hover:text-[#3f84d4] transition-colors"
+        >
           {project.title}
-        </h3>
+        </Link>
         {project.role && (
           <p className="mt-0.5 text-xs font-bold text-[#5d96d6]">
             {project.role}
@@ -59,6 +61,14 @@ export default function ProjectCard({ project }: { project: ProjectItem }) {
 
         {/* Actions */}
         <div className="mt-5 pt-3.5 border-t border-[#ebf4ff] flex items-center gap-2">
+          <Link
+            href={`/projects/${project.id}`}
+            className="squishy-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#4f94e2] text-white text-xs font-bold hover:bg-[#3f84d4]"
+          >
+            <span>Detail</span>
+            <ArrowRightIcon className="w-3.5 h-3.5" />
+          </Link>
+
           <a
             href={project.repoUrl}
             target="_blank"
@@ -68,27 +78,6 @@ export default function ProjectCard({ project }: { project: ProjectItem }) {
             <GitHubIcon className="w-3.5 h-3.5" />
             <span>Code</span>
           </a>
-
-          {project.demoUrl &&
-            (isInternalDemo ? (
-              <Link
-                href={project.demoUrl}
-                className="squishy-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#4f94e2] text-white text-xs font-bold hover:bg-[#3f84d4]"
-              >
-                <span>Preview</span>
-                <ExternalIcon className="w-3 h-3" />
-              </Link>
-            ) : (
-              <a
-                href={project.demoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="squishy-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#4f94e2] text-white text-xs font-bold hover:bg-[#3f84d4]"
-              >
-                <span>Lihat</span>
-                <ExternalIcon className="w-3 h-3" />
-              </a>
-            ))}
         </div>
       </div>
     </article>
