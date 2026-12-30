@@ -87,9 +87,9 @@ export default function HomePage() {
                 </div>
 
                 {/* Soft Frame */}
-                <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-[2.5rem] rotate-2 bg-gradient-to-br from-[#e2f1ff] via-[#c7e4ff] to-[#98cbff] p-2.5 shadow-[0_20px_50px_-18px_rgba(79,148,226,0.45)]">
-                  <div className="w-full h-full rounded-[2rem] -rotate-2 bg-white/90 border border-white flex flex-col items-center justify-center p-6 text-center">
-                    <div className="w-28 h-28 rounded-full p-1 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] mb-3 shadow-md">
+                <div className="w-72 sm:w-80 rounded-[2.5rem] rotate-2 bg-gradient-to-br from-[#e2f1ff] via-[#c7e4ff] to-[#98cbff] p-2.5 shadow-[0_20px_50px_-18px_rgba(79,148,226,0.45)]">
+                  <div className="w-full rounded-[2rem] -rotate-2 bg-white/90 border border-white flex flex-col items-center justify-center px-5 py-6 text-center">
+                    <div className="w-44 h-44 sm:w-52 sm:h-52 rounded-full p-1.5 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] mb-4 shadow-md">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={PROFILE.avatarUrl}
@@ -105,9 +105,6 @@ export default function HomePage() {
                     </p>
                     <p className="mt-1 text-xs font-bold tracking-wider uppercase text-[#6a90b8]">
                       cute • calm • curious
-                    </p>
-                    <p className="mt-2 text-xs text-[#6488ad] leading-snug">
-                      ( •̀ᴗ•́ ) ♡
                     </p>
                   </div>
                 </div>
