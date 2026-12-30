@@ -34,14 +34,26 @@ export default function AboutPage() {
 
       {/* Bento Bio + Favorites */}
       <section className="grid md:grid-cols-12 gap-5">
-        <div className="md:col-span-7 cute-card rounded-3xl p-7 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#edf5ff] text-[#2e6aa8] text-xs font-bold">
-            <CloudIcon className="w-3.5 h-3.5" />
-            <span>Halo! Aku {PROFILE.nickname}</span>
+        <div className="md:col-span-7 cute-card rounded-3xl p-7 space-y-5">
+          <div className="flex items-center gap-4">
+            <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full p-1 bg-gradient-to-br from-[#dceeff] to-[#8bc6ff] shadow-md shrink-0">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={PROFILE.avatarUrl}
+                alt={PROFILE.name}
+                className="w-full h-full rounded-full object-cover bg-white"
+              />
+            </div>
+            <div className="space-y-1">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#edf5ff] text-[#2e6aa8] text-xs font-bold">
+                <CloudIcon className="w-3.5 h-3.5" />
+                <span>Halo! Aku {PROFILE.nickname}</span>
+              </div>
+              <h2 className="text-xl sm:text-2xl font-bold text-[#1f3b5c]">
+                Modern look, soft blue heart.
+              </h2>
+            </div>
           </div>
-          <h2 className="text-2xl font-bold text-[#1f3b5c]">
-            Modern look, soft blue heart.
-          </h2>
           <p className="text-sm sm:text-base text-[#4e7092] leading-relaxed">
             Aku suka dunia web karena terasa seperti menyusun kamar impian: bisa
             diatur biar rapi, nyaman dilihat, dan punya sentuhan kepribadian
